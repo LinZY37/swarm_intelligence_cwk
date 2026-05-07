@@ -1,0 +1,63 @@
+{
+  "map": "building_floor_1_floor_2",
+  "student_count": 200,
+  "initial_distribution": {
+    "floor_1": 100,
+    "floor_2": 100
+  },
+  "total_time_seconds": 55.75,
+  "fully_evacuated": true,
+  "evacuation_rate": 1.0,
+  "avg_speed": 1.106,
+  "avg_density": 0.0401,
+  "peak_density": 1.7778,
+  "last_active_count": 0,
+  "stair_transfer_count": 100,
+  "max_stair_queue": 7,
+  "leader_count": 0,
+  "leader_ratio": 0.0,
+  "exit_summary": [
+    {
+      "exit_index": 0,
+      "position": {
+        "x": 15.0,
+        "y": 0.5
+      },
+      "cells": [
+        {
+          "x": 14,
+          "y": 0
+        },
+        {
+          "x": 15,
+          "y": 0
+        }
+      ],
+      "evacuated_count": 45,
+      "max_queue": 6,
+      "avg_queue": 0.955,
+      "utilization": 0.225
+    },
+    {
+      "exit_index": 1,
+      "position": {
+        "x": 29.5,
+        "y": 44.0
+      },
+      "cells": [
+        {
+          "x": 29,
+          "y": 43
+        },
+        {
+          "x": 29,
+          "y": 44
+        }
+      ],
+      "evacuated_count": 155,
+      "max_queue": 15,
+      "avg_queue": 3.951,
+      "utilization": 0.775
+    }
+  ]
+}

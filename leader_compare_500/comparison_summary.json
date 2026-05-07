@@ -1,0 +1,26 @@
+[
+  {
+    "mode": "baseline",
+    "student_count": 500,
+    "leader_count": 0,
+    "total_time_seconds": 61.25,
+    "avg_speed": 1.111,
+    "avg_density": 0.0912,
+    "peak_density": 3.1111,
+    "avg_exit_queue": 5.551,
+    "max_exit_queue": 25,
+    "evacuation_rate": 1.0
+  },
+  {
+    "mode": "leader_follower",
+    "student_count": 500,
+    "leader_count": 10,
+    "total_time_seconds": 62.5,
+    "avg_speed": 1.119,
+    "avg_density": 0.0869,
+    "peak_density": 3.5556,
+    "avg_exit_queue": 5.348,
+    "max_exit_queue": 27,
+    "evacuation_rate": 1.0
+  }
+]

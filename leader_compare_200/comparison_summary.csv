@@ -1,0 +1,3 @@
+mode,student_count,leader_count,total_time_seconds,avg_speed,avg_density,peak_density,avg_exit_queue,max_exit_queue,evacuation_rate
+baseline,200,0,55.75,1.106,0.0401,1.7778,2.453,15,1.0
+leader_follower,200,4,58.25,1.106,0.0375,1.5556,2.26,13,1.0
